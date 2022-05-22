@@ -144,13 +144,28 @@ arr4.flat(Infinity); // [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
 ```
 ----------------------------------------------------------------------------------------------------------------------------------------
 
-#### 
+#### array.flatMap()
+- Its a combination of both map n flat()
+- It is identical to a map() followed by a flat() of depth 1.
+```
+let arr1 = [1, 2, 3, 4];
+arr1 = arr1.map(x => [x * 2]); // [[2], [4], [6], [8]]
+arr1.flat() // [2, 4, 6, 8]
 
+arr1.flatMap(x => [x * 2]); // [2, 4, 6, 8]
+// only one level is flattened
 
-
+arr1.flatMap(x => [[x * 2]]); // [[2], [4], [6], [8]]
+```
 ----------------------------------------------------------------------------------------------------------------------------------------
 
-#### 
+#### Arrow vs Regular Functions
+
+| Regular function | Arrow function |
+|----------|-------------|
+|**this:** This refers to global object in Regular fun | **this:** This refers to current function in arrow fun |
+| **Constructor:** You can create constructor in regular fun `Ex: const Name = new People('name')` | **Constructor:** You can’t create constructor in arrow fun `Ex: const Name = new People('name')` // throws people is not a constructor error |
+|**Return** We have to return the value in function to get it `function myFunction(num) { num + 1 }` // undefined | **Return** Inbuilt return in arrow function `function myFunction = (num) => num + 1` // returns n + 1 values |
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
