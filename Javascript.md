@@ -125,8 +125,8 @@ Ex: var twoSum = function(nums, target) {
 ### Array Destructuring
 - It makes it possible to unpack values from arrays, or properties from objects, into distinct variables.
 ```
-const Blume ={ locations: ['Bangalore','US','Australia']} const{ locations:
-[Location]} = Blume
+const Blume ={ locations: ['Bangalore','US','Australia']} 
+const{ locations: [Location]} = Blume
 ```
 ----------------------------------------------------------------------------------------------------------------------------------------
 
