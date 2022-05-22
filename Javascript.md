@@ -72,6 +72,10 @@ customPromise.then(result => console.log(result)) // data
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 ### What is reduce function?
+- The reduce() method executes a reducer function for array element. The reduce() method returns a single value: the function's accumulated result. The reduce() method does not execute the function for empty array elements. The reduce() method does not change the original array.
+```
+syntax: array.reduce(function(total, currentValue, currentIndex, arr), initialValue)
+```
 ----------------------------------------------------------------------------------------------------------------------------------------
             
 ### What is forEach function?
@@ -169,28 +173,67 @@ arr1.flatMap(x => [[x * 2]]); // [[2], [4], [6], [8]]
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
-#### 
+### debounce vs throttle
+- The main difference between throttling and debouncing is that throttling executes the function at a regular interval, while debouncing executes the function only after some cooling period.
+```
+throttling: setInterval()
+debouncing: setTimeout()
+```
+----------------------------------------------------------------------------------------------------------------------------------------
+
+### Generator function in javascript
+- When this function called, initially it will execute the code. Instead, it returns a special type of iterator, called a Generator. When a value is consumed by calling the generator's next method, the Generator function executes until it encounters the yield keyword.
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
-### 
+### How JS engine work
+- To run JS application we require JS engine which is available in all javascript runtime environments 
+`Code -> Parsing -> Compilation -> Execution`
+#### Parsing:
+- It converts JS code into AST tokens
+#### Compiler:
+- It basically compiles the code before even code executing.
+- It generates new code that is optimised, so it improve performance and code is fast
+- Its more efficiency 
+- Compiler optimization techniques
+-- Inlining
+-- Copy elision
+-- It eliminates unnecessary copying of objects
+-- Inline caching
+
+#### Interpreter:
+- It executes the code line by line, it doesn’t know what will happen in the next line.
+- Its faster than compiler
+
+- Js behaves like both interpreter n compiler lang, its completely depends on the jS engine
+- JS engine initially using Interpreter but now most of the modern browsers using both together that mix it as Just in compile lang
+Few js engines use: AOT - ahead of time compilation.
+
+#### Execution:
+- Execution can’t be done without memory heap and call-stack
+- Memory heap
+-- Memory collector (all the variables and functions allocation memory)
+-- Garbage collector
+--- It tries to sweep the not been used or settimeouts by using Mark & Sweep algorithm
+--- Mark & Sweep: After clearing, it shifts all the remaining objects and creates a single chunk of free memory space, however it takes good amount of time bcaz it has to go through multiple times
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
-### 
+### What is a Pure Function?
+- A pure function is a function which, Given the same input, will always return the same output. Produces no side effects.
+----------------------------------------------------------------------------------------------------------------------------------------
+
+### What is a Promise?
+-  The code does not directly or immediately return a value. Instead, it returns a promise that it will eventually provide the value at a later time. A promise in JavaScript is asynchronous, meaning it takes time to resolve or finish.
+- Which will have 3 states
+-- Fulfilled: onFulfilled() will be called (e.g., resolve() was called)
+-- Rejected: onRejected() will be called (e.g., reject() was called)
+-- Pending: not yet fulfilled or rejected
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
-### 
-
-----------------------------------------------------------------------------------------------------------------------------------------
-
-### 
-
-----------------------------------------------------------------------------------------------------------------------------------------
-
-### 
-
+### encodeURI()
+- The encodeURI() function encodes a URI by replacing each instance of certain characters by one, two, three, or four escape sequences representing the UTF-8 encoding of the character (will only be four escape sequences for characters composed of two "surrogate" characters).
 ----------------------------------------------------------------------------------------------------------------------------------------
 
 ### 
