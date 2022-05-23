@@ -241,7 +241,17 @@ Few js engines use: AOT - ahead of time compilation.
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
-### 
+### Splice in js
+- Splice is used to remove or add elements from the existing array.
+  - It will accept multiple arguments 
+  - First argument is where it starts from.
+  - Second argument is no.of items from the starting element.
+  - After second argument we can have as many as we want, that will be added to the existed array.
+```
+let array = ["hello","welcome","to","my","world"];
+array.splice(3,1,"the")
+console.log(array) // hello welcome the my world 
+```
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
