@@ -60,3 +60,6 @@ I am a big fan of CSS-in-JS especially styled-components but in this article i w
 - Third party packages to scan and provide report on react app
 
 ----------------------------------------------------------------------------------------------------------------------------------------
+### dependency injection in React?
+- Passing props is the simplest way to think at dependency injection.
+- If you have a prop.text, you can render whatever text you give that prop in the parent. The children does not need to know about the text, its job is to render the prop text whatever it is.
