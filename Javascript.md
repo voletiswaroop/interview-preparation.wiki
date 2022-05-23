@@ -236,7 +236,8 @@ Few js engines use: AOT - ahead of time compilation.
 - The encodeURI() function encodes a URI by replacing each instance of certain characters by one, two, three, or four escape sequences representing the UTF-8 encoding of the character (will only be four escape sequences for characters composed of two "surrogate" characters).
 ----------------------------------------------------------------------------------------------------------------------------------------
 
-### 
+### Lazing loading in JS
+- 
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
