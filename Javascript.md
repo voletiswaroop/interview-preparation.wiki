@@ -1,3 +1,18 @@
+### Working of Javascript & Execution context.
+
+- Javascript is a synchronous single threaded language, because it can execute one command at a time in a specific order.
+#### Execution context 
+- Two components:
+  - Memory/Variable Environment - Key value pairs, variable & it’s value(defined & value. Later discussed).
+  - Code/Thread of Execution - Whole javascript code execution takes place here.
+#### Global Execution 
+- Global Execution context of javascript is created in two phases:
+  - Memory creation phase: variables were allocated with undefined & functions get their code copied inside the memory execution phase.
+  - Code execution phase: Javascript code is executed line by line. And variables in memory components get their values & functions(mini program) creates their own execution context inside the call stack
+#### Call Stack: 
+- Manages the creation, deletions & the control of execution context using call stack. Call stack pushes the execution contexts one by one & pops a particular execution context when return statement is executed. In this way call stack makes javascript working smooth.
+
+----------------------------------------------------------------------------------------------------------------------------------------
 ### Array Methods in Javascript?
 - push() :- We use this to add an element at the end of an array.
 - pop() :-  We use this to remove the last element of an array.
