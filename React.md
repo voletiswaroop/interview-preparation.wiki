@@ -42,3 +42,21 @@ I am a big fan of CSS-in-JS especially styled-components but in this article i w
 - We can't use other css utilities like SCSS, LESS and PostCSS.
 - CSSLinting will be difficult
 ---------------------------------------------------------------------------------------------------------------------------------------------------
+### Optimize React App
+- Convert classful components to functional components - for code clean
+- Redesign file structure and break up components into smaller pieces
+- Clean code
+- Removing unnecessary variable
+- Optimized code - Es6
+- Using pure-component
+- Using Webpack
+- Using bundler and serve files chunk based
+- look for re-rendering states
+- If package is more/huge then use code splitting
+- Find the API calls which needs to update in API side
+- Find how efficiently using states
+- Using CDN
+- If the functions are binding in the constructor then bind them in respective actions.
+- Third party packages to scan and provide report on react app
+
+----------------------------------------------------------------------------------------------------------------------------------------
