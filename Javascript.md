@@ -13,6 +13,11 @@
 - Manages the creation, deletions & the control of execution context using call stack. Call stack pushes the execution contexts one by one & pops a particular execution context when return statement is executed. In this way call stack makes javascript working smooth.
 
 ----------------------------------------------------------------------------------------------------------------------------------------
+### Why JavaScript is famous?
+- JavaScript is the only native language to web browser.
+- JavaScript can be used in web development, in server applications, mobile application development, in gaming, Machine learning etc.
+
+----------------------------------------------------------------------------------------------------------------------------------------
 ### Array Methods in Javascript?
 - push() :- We use this to add an element at the end of an array.
 - pop() :-  We use this to remove the last element of an array.
