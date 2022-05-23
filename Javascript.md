@@ -298,8 +298,8 @@ deepFreeze(config);
 
 
 
-CREATE | READ | UPDATE | DELETE
--- | -- | -- | --
+| |CREATE | READ | UPDATE | DELETE
+-- | -- | -- | -- |
 freeze | ❌ | ✔️ | ❌ | ❌ |
 seal | ❌ | ✔️ | ✔️ | ❌ |
 preventExtensions | ❌ | ✔️ | ✔️ | ✔️ |
