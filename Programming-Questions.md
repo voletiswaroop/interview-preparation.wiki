@@ -8,3 +8,6 @@
 - Fibonacci numbers/series
 - Return a list of elements that exist in both arrays
 - Auto complete otp/passwords
+- Memorize function
+- Retry failure api based on given no.of times
+
