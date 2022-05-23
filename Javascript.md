@@ -269,5 +269,40 @@ console.log(array) // hello welcome the my world
 ```
 
 ----------------------------------------------------------------------------------------------------------------------------------------
+### Object immutable
+- Object.freeze will make the object shallow immutable.
+```
+const array = {name: "Hello", lang: "javascript"}
+Object.freeze(array)
+array.psudo = "js" // will not update and also will not trow any error
 
-### 
+```
+----------------------------------------------------------------------------------------------------------------------------------------
+### How to Deep Freeze/immutable an Object in JavaScript
+- By default js will not support deep immutable of an object/array, To do that, we can write a simple function like this:
+```
+const deepFreeze = obj => {
+  Object.keys(obj).forEach(prop => {
+    if (typeof obj[prop] === 'object') deepFreeze(obj[prop]);
+  });
+  return Object.freeze(obj);
+};
+
+deepFreeze(config);
+```
+----------------------------------------------------------------------------------------------------------------------------------------
+### Seal(), Freeze() and preventExtentions()
+- Object.freeze - Will make the object shallow immutable.
+- Object.seal – We can not add a new property or delete existing properties of an object sealed with this method. But we can still update the value of existing properties.
+- Object.preventExtensions – This method prevents new property creation. But you can update and delete existing properties.
+
+
+
+CREATE | READ | UPDATE | DELETE
+-- | -- | -- | --
+freeze | ❌ | ✔️ | ❌ | ❌ |
+seal | ❌ | ✔️ | ✔️ | ❌ |
+preventExtensions | ❌ | ✔️ | ✔️ | ✔️ |
+
+
+----------------------------------------------------------------------------------------------------------------------------------------
