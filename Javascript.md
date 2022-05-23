@@ -296,10 +296,8 @@ deepFreeze(config);
 - Object.seal – We can not add a new property or delete existing properties of an object sealed with this method. But we can still update the value of existing properties.
 - Object.preventExtensions – This method prevents new property creation. But you can update and delete existing properties.
 
-
-
-| |CREATE | READ | UPDATE | DELETE|
-| -- | -- | -- | -- |
+| | CREATE | READ | UPDATE | DELETE|
+| -- | -- | -- | -- | -- |
 freeze | ❌ | ✔️ | ❌ | ❌ |
 seal | ❌ | ✔️ | ✔️ | ❌ |
 preventExtensions | ❌ | ✔️ | ✔️ | ✔️ |
