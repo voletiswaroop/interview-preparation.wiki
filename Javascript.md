@@ -27,8 +27,40 @@
 - sort() :- We use this to sort the elements of an array
 - indexOf() :- We use this to find the index of an element in an array
 - reverse() :- We use this to reverse the elements in an array
-----------------------------------------------------------------------------------------------------------------------------------------
 
+----------------------------------------------------------------------------------------------------------------------------------------
+### How JS engine work
+- To run JS application we require JS engine which is available in all javascript runtime environments 
+`Code -> Parsing -> Compilation -> Execution`
+#### Parsing:
+- It converts JS code into AST tokens
+#### Compiler:
+- It basically compiles the code before even code executing.
+- It generates new code that is optimised, so it improve performance and code is fast
+- Its more efficiency 
+- Compiler optimization techniques
+-- Inlining
+-- Copy elision
+-- It eliminates unnecessary copying of objects
+-- Inline caching
+
+#### Interpreter:
+- It executes the code line by line, it doesn’t know what will happen in the next line.
+- Its faster than compiler
+
+- Js behaves like both interpreter n compiler lang, its completely depends on the jS engine
+- JS engine initially using Interpreter but now most of the modern browsers using both together that mix it as Just in compile lang
+Few js engines use: AOT - ahead of time compilation.
+
+#### Execution:
+- Execution can’t be done without memory heap and call-stack
+- Memory heap
+-- Memory collector (all the variables and functions allocation memory)
+-- Garbage collector
+--- It tries to sweep the not been used or settimeouts by using Mark & Sweep algorithm
+--- Mark & Sweep: After clearing, it shifts all the remaining objects and creates a single chunk of free memory space, however it takes good amount of time bcaz it has to go through multiple times
+
+----------------------------------------------------------------------------------------------------------------------------------------
 ### replaceAll in javascript?
 ```
 const str = "welcome to front end interview tips" 
@@ -203,39 +235,6 @@ debouncing: setTimeout()
 
 ### Generator function in javascript
 - When this function called, initially it will execute the code. Instead, it returns a special type of iterator, called a Generator. When a value is consumed by calling the generator's next method, the Generator function executes until it encounters the yield keyword.
-
-----------------------------------------------------------------------------------------------------------------------------------------
-
-### How JS engine work
-- To run JS application we require JS engine which is available in all javascript runtime environments 
-`Code -> Parsing -> Compilation -> Execution`
-#### Parsing:
-- It converts JS code into AST tokens
-#### Compiler:
-- It basically compiles the code before even code executing.
-- It generates new code that is optimised, so it improve performance and code is fast
-- Its more efficiency 
-- Compiler optimization techniques
--- Inlining
--- Copy elision
--- It eliminates unnecessary copying of objects
--- Inline caching
-
-#### Interpreter:
-- It executes the code line by line, it doesn’t know what will happen in the next line.
-- Its faster than compiler
-
-- Js behaves like both interpreter n compiler lang, its completely depends on the jS engine
-- JS engine initially using Interpreter but now most of the modern browsers using both together that mix it as Just in compile lang
-Few js engines use: AOT - ahead of time compilation.
-
-#### Execution:
-- Execution can’t be done without memory heap and call-stack
-- Memory heap
--- Memory collector (all the variables and functions allocation memory)
--- Garbage collector
---- It tries to sweep the not been used or settimeouts by using Mark & Sweep algorithm
---- Mark & Sweep: After clearing, it shifts all the remaining objects and creates a single chunk of free memory space, however it takes good amount of time bcaz it has to go through multiple times
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
