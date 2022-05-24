@@ -18,17 +18,6 @@
 - JavaScript can be used in web development, in server applications, mobile application development, in gaming, Machine learning etc.
 
 ----------------------------------------------------------------------------------------------------------------------------------------
-### Array Methods in Javascript?
-- push() :- We use this to add an element at the end of an array.
-- pop() :-  We use this to remove the last element of an array.
-- shift() :- We use this to remove the first element of an array.
-- unshift() :- We use this to add an element at the begining of an array.
-- join() :- We use this to concatenate or join all the elements in the array into one string. We can use our preferred connectors inside the ' '  single quotes.
-- sort() :- We use this to sort the elements of an array
-- indexOf() :- We use this to find the index of an element in an array
-- reverse() :- We use this to reverse the elements in an array
-
-----------------------------------------------------------------------------------------------------------------------------------------
 ### How JS engine work
 - To run JS application we require JS engine which is available in all javascript runtime environments 
 `Code -> Parsing -> Compilation -> Execution`
@@ -55,10 +44,21 @@ Few js engines use: AOT - ahead of time compilation.
 #### Execution:
 - Execution can’t be done without memory heap and call-stack
 - Memory heap
--- Memory collector (all the variables and functions allocation memory)
--- Garbage collector
---- It tries to sweep the not been used or settimeouts by using Mark & Sweep algorithm
---- Mark & Sweep: After clearing, it shifts all the remaining objects and creates a single chunk of free memory space, however it takes good amount of time bcaz it has to go through multiple times
+  - Memory collector (all the variables and functions allocation memory)
+  - Garbage collector
+    - It tries to sweep the not been used or settimeouts by using Mark & Sweep algorithm
+    - Mark & Sweep: After clearing, it shifts all the remaining objects and creates a single chunk of free memory space, however it takes good amount of time bcaz it has to go through multiple times
+
+----------------------------------------------------------------------------------------------------------------------------------------
+### Array Methods in Javascript?
+- push() :- We use this to add an element at the end of an array.
+- pop() :-  We use this to remove the last element of an array.
+- shift() :- We use this to remove the first element of an array.
+- unshift() :- We use this to add an element at the begining of an array.
+- join() :- We use this to concatenate or join all the elements in the array into one string. We can use our preferred connectors inside the ' '  single quotes.
+- sort() :- We use this to sort the elements of an array
+- indexOf() :- We use this to find the index of an element in an array
+- reverse() :- We use this to reverse the elements in an array
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 ### replaceAll in javascript?
