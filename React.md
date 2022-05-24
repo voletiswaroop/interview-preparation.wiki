@@ -63,3 +63,30 @@ I am a big fan of CSS-in-JS especially styled-components but in this article i w
 ### dependency injection in React?
 - Passing props is the simplest way to think at dependency injection.
 - If you have a prop.text, you can render whatever text you give that prop in the parent. The children does not need to know about the text, its job is to render the prop text whatever it is.
+
+----------------------------------------------------------------------------------------------------------------------------------------
+### state vs props
+
+| Props | State |
+|-------|-------|
+| Props are variables passed to it by its parent| State is also a variable but directly created/managed by same component |
+|Props are ready only and immutable | States are mutable |
+| Props allow us to share data from one comp to another comp | State hold the information about same comp |
+|Props are external and controlled by whatever the renders the component | The states are internal and controlled by same comp |
+| Props are used to communicate btwn the components| State can be used to handle dynamic changes of the same comp|
+| Props can be accessed by the child comp | States can't be shared to child comp |
+
+----------------------------------------------------------------------------------------------------------------------------------------
+###
+----------------------------------------------------------------------------------------------------------------------------------------
+###
+----------------------------------------------------------------------------------------------------------------------------------------
+###
+----------------------------------------------------------------------------------------------------------------------------------------
+###
+----------------------------------------------------------------------------------------------------------------------------------------
+###
+----------------------------------------------------------------------------------------------------------------------------------------
+###
+----------------------------------------------------------------------------------------------------------------------------------------
+###
