@@ -311,7 +311,35 @@ preventExtensions | ❌ | ✔️ | ✔️ | ✔️ |
 - There is no way to do this, once an object has been frozen there is no way to unfreeze it. This is technically correct as far as mutating the existing object. However, you can copy/clone the existing object and mutate it's properties now.
 
 ----------------------------------------------------------------------------------------------------------------------------------------
-### 
+### What is higher-order function?
+-A function that takes function as an argument or A function that returns a function is called as higher-order function.
+```
+e.g.
+function x(){
+  console.log("Rizwan")
+}
+
+function y(x){
+  x()
+}
+
+x() -> callback function
+y() -> higher-order function
+```
+- There are in-built javascript higher order functions:
+  ``` 
+.map()
+.forEach()
+.filter()
+.reduce()
+```
+- Now you will ask me, how these array methods are higher-order functions?
+  - Yes, the idea is we pass function as parameter to these methods written above and return our desired results.
+```
+e.g.
+const numbers = [1, 2, 3, 4, 5];
+const newArray = numbers.map((number) => number + 1);
+```
 ----------------------------------------------------------------------------------------------------------------------------------------
 ### 
 ----------------------------------------------------------------------------------------------------------------------------------------
