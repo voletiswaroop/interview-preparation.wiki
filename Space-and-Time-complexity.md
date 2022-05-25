@@ -2,10 +2,10 @@
 - Big-O notation describes an asymptotic upper bound. It represents the algorithm’s scalability and performance.
 - Simply put, it gives the worst-case scenario of an algorithm’s growth rate. We can say that: “the amount of space this algorithm takes will grow no more quickly than this f(x), but it could grow more slowly.”
 - Let’s see a few examples of expressing space complexity using big-O notation, starting from slowest space growth (best) to fastest (worst):
-  - O(1) – constant complexity – takes the same amount of space regardless of the input size
-  - O(log n) – logarithmic complexity – takes space proportional to the log of the input size
-  - O(n) – linear complexity – takes space directly proportional to the input size
-  - O(n log n) – log-linear/quasilinear complexity – also called “linearithmic”, its space complexity grows proportionally to the input size and a logarithmic factor
+  - O(1) – constant complexity – takes the same amount of space regardless of the input size.
+  - O(log n) – logarithmic complexity – takes space proportional to the log of the input size.
+  - O(n) – linear complexity – takes space directly proportional to the input size.
+  - O(n log n) – log-linear/quasilinear complexity – also called “linearithmic”, its space complexity grows proportionally to the input size and a logarithmic factor.
   - O(n^2) – square/polynomial complexity – space complexity grows proportionally to the square of the input size.
 
 ----------------------------------------------------------------------------------------------------------------------------------------
