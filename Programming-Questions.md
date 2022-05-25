@@ -12,5 +12,5 @@
 - Retry failure api based on given no.of times
 - Write a function to validate date
 - Generate array based on given number
-- 
+- clearAllTimeout in JavaScript
 
