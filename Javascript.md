@@ -28,10 +28,10 @@
 - It generates new code that is optimised, so it improve performance and code is fast
 - Its more efficiency 
 - Compiler optimization techniques
--- Inlining
--- Copy elision
--- It eliminates unnecessary copying of objects
--- Inline caching
+  - Inlining
+  - Copy elision
+  - It eliminates unnecessary copying of objects
+  - Inline caching
 
 #### Interpreter:
 - It executes the code line by line, it doesn’t know what will happen in the next line.
@@ -245,9 +245,9 @@ debouncing: setTimeout()
 ### What is a Promise?
 -  The code does not directly or immediately return a value. Instead, it returns a promise that it will eventually provide the value at a later time. A promise in JavaScript is asynchronous, meaning it takes time to resolve or finish.
 - Which will have 3 states
--- Fulfilled: onFulfilled() will be called (e.g., resolve() was called)
--- Rejected: onRejected() will be called (e.g., reject() was called)
--- Pending: not yet fulfilled or rejected
+  - Fulfilled: onFulfilled() will be called (e.g., resolve() was called)
+  - Rejected: onRejected() will be called (e.g., reject() was called)
+  - Pending: not yet fulfilled or rejected
 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
