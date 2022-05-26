@@ -239,7 +239,7 @@ Ex: const obj = new Set("Free fire")
 ``` 
 ----------------------------------------------------------------------------------------------------------------------------------------
 
-### Deep clone obj in JS
+### Object deep clone in JS
 ```
 JSON.parse(JSON.stringify(obj))
 ```
