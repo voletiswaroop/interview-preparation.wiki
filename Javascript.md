@@ -61,34 +61,6 @@ Few js engines use: AOT - ahead of time compilation.
 - reverse() :- We use this to reverse the elements in an array
 
 ----------------------------------------------------------------------------------------------------------------------------------------
-### replaceAll in javascript?
-```
-const str = "welcome to front end interview tips" 
-str.replace(/t/g,'a') or str.replaceAll('t','a')
-```
-----------------------------------------------------------------------------------------------------------------------------------------
-            
-### Skip elements in array using destructuring ?
-```
-const ary = ['test','test1','test2','test3','test4','test5','test6'];
-const [,,...remaining] = ary
-console.log(remaining)
-```
-----------------------------------------------------------------------------------------------------------------------------------------
-            
-### is Set case senstive - Yes 
-```
-Ex: const obj = new Set("Free fire")
-    console.log(...obj) // "F", "r", "e", " ", "f", "i"
-``` 
-----------------------------------------------------------------------------------------------------------------------------------------
-
-### Deep clone obj in JS
-```
-JSON.parse(JSON.stringify(obj))
-```
-----------------------------------------------------------------------------------------------------------------------------------------
-
 ### Function Currying ?
 Currying is when a function, rather than taking all arguments at once, takes the first one and returns a new function, which then takes the second 
 one and returns a new function, and so on until all arguments are completed.
