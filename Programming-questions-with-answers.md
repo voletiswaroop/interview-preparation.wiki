@@ -133,3 +133,110 @@ function generateArray(num) {
 }
 console.log(generateArray(3)) //[1, 2, 3]
 ```
+----------------------------------------------------------------------------------------------------------------------------------------
+### Write a function to validate date
+```
+const isValidateDate = (date) => {
+  try {
+  	new Date(date).toISOString();
+  }catch(error){
+  return false
+  }
+  return true
+}
+console.log(isValidateDate("15/12/1990")) // false
+console.log(isValidateDate("12 Decemenber 1988")) //true
+console.log(isValidateDate("12-15-1990")) // true
+console.log(isValidateDate("12/15/1988")) // true
+```
+----------------------------------------------------------------------------------------------------------------------------------------
+### Debounce
+```
+const debounceFun = (fun, delay) => {
+  let debounceDelay;
+  return function() {
+    let context = this,
+      args = arguments;
+    clearTimeout(debounceDelay);
+    debounceDelay = setTimeout(() => {
+      fun.apply((context, args))
+    }, delay)
+  }
+}
+let extenstion = debounceFun(dummyFn, 2000)
+```
+----------------------------------------------------------------------------------------------------------------------------------------
+### function to check given a string of braces(brackets) are balanced
+```
+function checkBraces(value) {
+  let symbolMap = {
+    ']': '[',
+    '}': '{',
+    ')': '('
+  }
+  const dummy = [];
+  for (let i = 0; i < value.length; i++) {
+    if (value[i] === '(' || value[i] === '{' || value[i] === '[') {
+      dummy.push(value[i])
+    } else if (dummy[dummy.length - 1] === symbolMap[value[i]]) {
+      dummy.pop()
+    } else {
+      return false
+    }
+  }
+  return dummy.length ? false : true
+
+}
+
+console.log(checkBraces('[{()}]'), '1');
+console.log(checkBraces('[{}()]'), '2');
+console.log(checkBraces('}[()]'), '3)');
+console.log(checkBraces('[{)(}]'), '4');
+console.log(checkBraces('[{}()'), '5');
+console.log(checkBraces('[()]{}{[()()]()}'), '6');
+console.log(checkBraces('[{{(})}]'), '7');
+```
+----------------------------------------------------------------------------------------------------------------------------------------
+### Format a string?
+- Based on the following conditions, format a given string:
+  - Should accept only alphanumeric characters
+  - Returns a string as a set of triplets
+    - Display last two strings as a pair if the last string is one
+```
+function FormatString(s) {
+  let formattedString = s.replace(/[^a-zA-Z0-9]/gi, '').match(/.{1,3}/g);
+  let lastString = formattedString[formattedString.length - 1];
+  let lastButOneString = formattedString[formattedString.length - 2];
+  if (lastString.length === 1) {
+    let getLastButOneStringLetter = lastButOneString.charAt(2)
+    formattedString[formattedString.length - 2] = lastButOneString.slice(0, 2)
+    formattedString[formattedString.length - 1] = getLastButOneStringLetter.concat(lastString)
+  }
+  return formattedString.join(' ')
+}
+console.log(FormatString('000 012-/3 212s*&^312s33w3f2d')) // "000 012 321 2s3 12s 33w 3f 2d"
+
+```
+----------------------------------------------------------------------------------------------------------------------------------------
+### 
+
+----------------------------------------------------------------------------------------------------------------------------------------
+### 
+
+----------------------------------------------------------------------------------------------------------------------------------------
+### 
+
+----------------------------------------------------------------------------------------------------------------------------------------
+### 
+
+----------------------------------------------------------------------------------------------------------------------------------------
+### 
+
+----------------------------------------------------------------------------------------------------------------------------------------
+### 
+
+----------------------------------------------------------------------------------------------------------------------------------------
+### 
+
+----------------------------------------------------------------------------------------------------------------------------------------
+### 
