@@ -1,4 +1,4 @@
-### Promise.all polypill code
+### Promise.all polyfill
 ```
 function customePromiseAll(data) {
   let dummy = [];
